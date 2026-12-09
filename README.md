@@ -40,19 +40,8 @@
 ```
 
 ```text
-Use $logo-concept-lab for “RIFF CLUB”, a playful music community.
-Explore characterful lettering or an organic mark rather than a corporate technology symbol.
-Compare the core identities before developing applications.
-```
-
-```text
 使用 $logo-concept-lab，只用 L、X 两个字母做三种纯黑图形。
 不要标题、编号、品牌全称；保留字母识读，改变真正的结构关系。
-```
-
-```text
-Use $logo-concept-lab to refine the selected logo's optical spacing.
-Keep the approved font and letterforms; deliver the requested transparent PNG.
 ```
 
 ## 文件导航
@@ -100,3 +89,108 @@ D 将非对称有机轮廓与开放负空间结合，探索亲和、灵活的科
 
 仓库提供方法指令，不附带图像生成服务或 Figma 连接器。可用时按任务调用；无编辑工具时交付本地文件并明确未同步。概念图、可编辑矢量、生产样与获批最终稿是不同交付状态。
 
+---
+
+# English
+
+# Logo Concept Lab
+
+Design logos, Chinese/Latin wordmarks, organic marks, and monograms from brand character. Choose the source of recognition, explore and curate actual artwork, then rebuild selected concepts as vectors and verify Figma delivery.
+
+## Design approach
+
+A bilingual workflow built around brand needs: establish the primary source of recognition, explore forms, compare actual artwork, and refine. Use shared contours, negative space, and letter fusion where the concept calls for them.
+
+- **Form before technique:** choose lettering, abstraction, organic strokes, or monograms from how the brand should be remembered.
+- **Stronger lettering:** work with skeletons, counters, defining strokes, balance, and spacing; distinguish quiet and expressive treatments.
+- **Actual visual curation:** inspect character, reading, and proportion; refine or reject weak work rather than justify it with stories or mockups.
+- **Implementation after selection:** establish a worthwhile visual direction before SVG/Figma reconstruction, avoiding forms chosen merely because they are easy to code.
+
+Preserve user constraints such as exact initials, symbol-only output, approved type, and transparent files. Bilingual lockups and extended systems are optional. Revised instructions and structural checks do not establish reference-level visual performance for every output.
+
+## Integrated workflow refinement
+
+For new concepts, establish the recognition source, visible structure, brand reason, and candidate differences. Identify style changes and lockup variants as such. Quiet character can support clear proportions and organizing relationships rather than only minor tweaks. Translate references into specific usable features and check for excessive resemblance. Route repairs by glyph accuracy, generic typesetting, similar candidates, optical balance, or reference proximity while preserving what works. Explicit type and color variant requests remain in scope.
+
+## Concepts and brand expression
+
+The updated workflow calibrates references, explores visual directions, screens actual artwork, and applies finite targeted refinement. When approved references exist, record visible targets in proportion, contour, negative space, or type; otherwise derive provisional targets from the supplied brand material. Without an explicit SVG request, choose image or sketch exploration as appropriate; image generation, geometry, and existing fonts are all optional methods. Normally recommend 2–3 directions with visible evidence and follow the user's requested count; default-font typesetting and generic icons may remain explorations. Record each refinement target and actual change, explain every presented version, and distinguish explorations, refinements, and recommendations. See [concept screening and visual review](references/concept-review.md) and [form and lettering](references/minimal-design.md). These method changes alone do not prove improved visual results.
+
+[Brand expression and system extensions](references/brand-expression.md) covers technology abstraction, translating emotion into form, and maintaining identity across marks and characters. Choose methods for the task: technology brands can explore structural and collaborative relationships, while emotional expression can emerge through proportion, contour, and rhythm. Test design hypotheses against actual artwork and applications.
+
+## Installation
+
+Copy the entire folder, retaining `SKILL.md` and `references/`, into your environment's skill directory. This installation uses `~/.codex/skills/logo-concept-lab/`; preserve the equivalent `skills/` location for a custom `CODEX_HOME`.
+
+Back up and compare an existing installation before merging. This repository does not bundle the additional local checking and export tools. Preserve existing `scripts/`, `templates/`, `tests/`, tool references, and entrypoint links rather than deleting the installed folder during replacement.
+
+## Example requests
+
+Each presented version is followed by a concise rationale covering form, combined elements or relationships, brand fit, and remaining issues. Explain the actual image outside the artwork; local revisions describe changes and preserved elements. Omit explanations when explicitly requested.
+
+```text
+Use $logo-concept-lab for “INTERFORM” (间物), a furniture brand, and explore two wordmark directions.
+Chinese-led, quiet and distinctive; design from counters and proportions, no furniture icons.
+Look at the core mark first, then decide whether a bilingual lockup is needed.
+```
+
+```text
+Use $logo-concept-lab for “RIFF CLUB”, a playful music community.
+Explore characterful lettering or an organic mark rather than a corporate technology symbol.
+Compare the core identities before developing applications.
+```
+
+```text
+Use $logo-concept-lab to make three solid-black marks from the letters L and X only.
+No title, numbering, or full brand name; keep the letters legible while changing the real structural relationships.
+```
+
+```text
+Use $logo-concept-lab to refine the selected logo's optical spacing.
+Keep the approved font and letterforms; deliver the requested transparent PNG.
+```
+
+## File guide
+
+- [SKILL.md](SKILL.md): Main workflow.
+- [references/minimal-design.md](references/minimal-design.md): Form, lettering, and bilingual relationships.
+- [references/concept-review.md](references/concept-review.md): Concept screening, reference comparison, prompt specificity, and iteration evidence.
+- [references/brand-expression.md](references/brand-expression.md): Technology abstraction, emotional expression, and optional extensions.
+- [references/construction.md](references/construction.md): Optional shared-contour, negative-space, and monogram methods.
+- [references/delivery.md](references/delivery.md): Vector reconstruction and Figma verification.
+
+## Recent test cases
+
+### Peijing Matrix · University institution
+
+A university-institution case covering visual exploration, selection, lettering coherence, bounded refinement, and bilateral symmetry. Initial, rejected, and partially successful revisions remain visible.
+
+![Peijing Matrix · Mirrored, simplified exploration](examples/peijing-matrix/s2-mirror-simplified.png)
+
+Four mirrored strokes surround an open center with a centered wordmark. Repeated ribbon layers were removed from the first symmetric study. This remains an unapproved raster concept, without vector or production validation.
+
+[View nine stage images, rationales, and validation limits](examples/peijing-matrix/README.md)
+
+### SYNORA · AI collaboration brand
+
+**SYNORA · AI collaboration brand:** a fictional brief explored through four directions—letterform, custom wordmark, shared space, and organic form—with the initial exploration and refinement retained. Every version includes a rationale, its visible elements, and a review.
+
+![B · Collaborative wordmark](examples/synora/b-collaborative-wordmark.png)
+
+B makes the name the primary identity, expressing collaboration through connected strokes; legibility at the joins still needs testing.
+
+![D · Adaptive intelligence](examples/synora/d-adaptive-intelligence.png)
+
+D combines an asymmetric organic contour with open negative space to explore an approachable, adaptive character; narrow areas still need small-size testing.
+
+[View all six images, rationales, and validation notes](examples/synora/README.md)
+
+These raster concepts were generated with the v3 workflow, with rationales added afterward. Vector reconstruction and production validation are not complete.
+
+## Historical studies
+
+The [earlier LX study](examples-lx.png) and [negative-space study](examples-negative-space.png) remain historical records, not visual benchmarks or evidence for this revision. They show the previous emphasis on monogram fusion and double readings, whose limited formal range this revision addresses.
+
+## Tools and delivery
+
+The repository provides instructions, not image-generation services or Figma connectors. Use available tools as the task requires; without editing tools, deliver local files and report that synchronization has not occurred. Concept images, editable vectors, production proofs, and approved final identities are distinct states.
