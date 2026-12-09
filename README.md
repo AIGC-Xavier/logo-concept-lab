@@ -25,9 +25,20 @@
 
 ## 安装
 
-复制整个目录，保留 `SKILL.md` 和 `references/`，放到当前环境的技能目录。本机已有安装路径为 `~/.codex/skills/logo-concept-lab/`；若使用自定义 `CODEX_HOME`，沿用对应的 `skills/` 位置。
+复制整个目录，保留 `SKILL.md` 和 `references/`，放到当前环境的技能目录。
 
 已有安装先备份、比较差异再合并；本次仓库包不包含本机额外安装的检查与导出工具。若已有 `scripts/`、`templates/`、`tests/` 和相关工具说明，保留这些文件及入口中的工具链接，不要用仓库包整目录删除替换。
+
+### Claude Code
+
+```bash
+mkdir -p "$HOME/.claude/skills"
+git clone https://github.com/AIGC-Xavier/logo-concept-lab.git "$HOME/.claude/skills/logo-concept-lab"
+```
+
+安装后输入 `/logo-concept-lab` 并附上品牌资料。技能会在本机的各个项目中可用，详见 [Claude Code 技能文档](https://code.claude.com/docs/en/skills)。
+
+下方示例采用 Codex 的 `$logo-concept-lab` 写法；在 Claude Code 中改用 `/logo-concept-lab` 即可。
 
 ## 调用示例
 
@@ -120,9 +131,20 @@ The updated workflow calibrates references, explores visual directions, screens 
 
 ## Installation
 
-Copy the entire folder, retaining `SKILL.md` and `references/`, into your environment's skill directory. This installation uses `~/.codex/skills/logo-concept-lab/`; preserve the equivalent `skills/` location for a custom `CODEX_HOME`.
+Copy the entire folder, retaining `SKILL.md` and `references/`, into your environment's skill directory.
 
 Back up and compare an existing installation before merging. This repository does not bundle the additional local checking and export tools. Preserve existing `scripts/`, `templates/`, `tests/`, tool references, and entrypoint links rather than deleting the installed folder during replacement.
+
+### Claude Code
+
+```bash
+mkdir -p "$HOME/.claude/skills"
+git clone https://github.com/AIGC-Xavier/logo-concept-lab.git "$HOME/.claude/skills/logo-concept-lab"
+```
+
+After installation, type `/logo-concept-lab` with the brand materials attached. The skill is available across projects on this machine; see the [Claude Code skills documentation](https://code.claude.com/docs/en/skills).
+
+The examples below use Codex's `$logo-concept-lab` form; in Claude Code, use `/logo-concept-lab` instead.
 
 ## Example requests
 
