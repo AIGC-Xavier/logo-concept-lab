@@ -1,6 +1,6 @@
 ---
 name: logo-concept-lab
-description: "根据品牌气质构思与精修 Logo，涵盖中英文字标、文化抽象、有机图形和字母组合；先验证视觉方向，再按需交付矢量与 Figma。Design and refine brand-led logos, Chinese/Latin wordmarks, abstract or organic marks, and monograms; evaluate visual directions before vector or Figma delivery."
+description: "根据品牌气质构思与精修 Logo，涵盖中英文字标、文化抽象、有机图形和字母组合。按需重绘标志、比较配色、适配 favicon 并交付矢量与 Figma。Design and refine brand-led logos, Chinese/Latin wordmarks, abstract or organic marks, and monograms. Redraw marks, compare palettes, prepare favicons, and deliver vectors or Figma work when needed."
 ---
 
 # Logo Concept Lab
@@ -67,3 +67,18 @@ Read only what the current task needs:
 清楚区分探索与推荐，未达标时如实说明，不为凑数推荐弱稿；用户明确要求的数量仍照给并标注状态。输出格式、比例和透明度服从本轮需求；位图概念不能冒充可编辑矢量。说明可见依据、实际文件和未解决问题，不擅自定稿。没有实际对照结果，不声称已达到参考水平。
 
 Separate explorations from recommendations, and report when no concept meets the bar rather than padding recommendations. Still deliver the exact requested count and label each status. Follow requested format, aspect ratio, and transparency; raster concepts are not editable vectors. Report visible evidence, actual files, and unresolved issues without declaring an unapproved final identity. Reference-level claims require actual comparison.
+
+## 6. 已有标志与应用交付 / Existing marks and application delivery
+
+**按任务进入。** 忠实重绘以获准使用的原稿为基准，先核对名称、轮廓、比例和保留项。参考风格的新设计需重新构思。仅做配色、图标适配或文件整理时，沿用已确认的标志，不重新设计。来源不明或字形难辨时，标出待确认项。
+
+**Start from the requested task.** For a faithful redraw, use the authorized original as the reference and verify the name, contours, proportions, and elements to preserve. Develop a new concept when only a style reference is supplied. For palette changes, icon adaptation, or file preparation, keep the approved mark. Flag uncertain sources or illegible characters for confirmation.
+
+**重绘与小尺寸。** 用可编辑路径还原选定图形，清理多余节点和意外重叠，修复非预期开口。镂空应在不同背景上仍透明。与原稿以相同显示大小比较轮廓、字距和视觉重心。制作 favicon 时，在实际像素尺寸查看细线、间隙和裁切，必要时单独简化小尺寸版本并保留主标。按目标环境和要求选择 SVG、PNG 或 ICO，检查实际导出内容。
+
+**Redraw and small sizes.** Rebuild the selected form as editable paths. Remove excess nodes and correct accidental overlaps or gaps. Cutouts should remain transparent on different backgrounds. Compare the redraw with the original at the same displayed size, checking contour, spacing, and visual balance. For a favicon, inspect fine lines, gaps, and cropping at the intended pixel sizes. If needed, simplify a separate small-size variant while preserving the master. Choose SVG, PNG, or ICO for the requested environment and verify the exported files.
+
+**配色与交付。** 先看单色轮廓，再固定图形比较颜色在浅底、深底和实际背景上的区分度。记录选定的屏幕色值（如 HEX 或 RGB）和适用背景。印刷色值及材料效果需按实际色彩条件和打样确认。按需交付可编辑源稿、矢量、透明图片与使用说明。交接时列明版本、文件用途、字体依赖、检查过的尺寸和未完成事项。需要 Figma 时按[交付检查](references/delivery.md)回读并查看画面。
+
+**Color and handoff.** Check the monochrome form first, then hold the artwork fixed while comparing colors on light, dark, and actual backgrounds. Record selected screen color values and where they apply. Confirm print colors and material effects against the relevant color conditions and proofs. Deliver editable source, vectors, transparent images, and usage notes as requested. Record the version, file purposes, font dependencies, sizes checked, and outstanding work. For Figma, use the [delivery checks](references/delivery.md) and inspect the resulting artwork.
+
